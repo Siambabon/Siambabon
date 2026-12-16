@@ -1,38 +1,40 @@
 # 👋 Hi, I'm Siam Babon
 
-> Aspiring Cybersecurity Consultant focused on **Cloud Security**, **Security Risk Management**, and **Security Architecture** — building secure, resilient, and business-aligned systems.
+> **Incident Response & Digital Forensics Practitioner** | **SOC Operations & Log Analysis** | Building structured, evidence-driven cyber defense workflows.
 
 ### 🛡️ Cybersecurity Researcher & Lab Practitioner | B.IT (Hons) in Computer Forensics @ UNIRAZAK
 
-Cybersecurity is not just about protecting technology—it is about understanding risk, enabling trust, and helping organizations make informed security decisions. 
+Effective cybersecurity is not just about tools—it is about structured investigation, clear evidence, and decisive action when incidents occur.
 
-Currently pursuing a **Bachelor of Information Technology (Honours) majoring in Computer Forensics** at **Universiti Tun Abdul Razak (UNIRAZAK)** in Kuala Lumpur, Malaysia, I am developing hands-on expertise across networking, Microsoft Azure, Windows and Linux security, Identity & Access Management (IAM), and defensive security practices. My focus lies in understanding how secure systems are designed, identifying potential risks before they become incidents, and translating technical concepts into practical recommendations.
+Currently pursuing a **Bachelor of Information Technology (Honours) in Computer Forensics** at **Universiti Tun Abdul Razak (UNIRAZAK)** in Kuala Lumpur, Malaysia, I am developing hands-on expertise in defensive security operations, log analysis, phishing triage, network traffic inspection, and digital forensics. My focus lies in investigating suspicious security events, reconstructing attack timelines, and translating complex technical findings into clear, executive-ready incident reports.
 
 ---
 
 ## 🔐 Core Focus Areas
 
-- **Cloud Security & Architecture:** Microsoft Azure, Security Architecture, Attack Surface Analysis, Resilient System Design
-- **Risk & Governance:** Security Risk Management, Threat & Risk Analysis, Security Documentation
-- **Defensive Operations:** Security Operations (SOC), Incident Response, Computer Forensics, Security Monitoring
-- **Identity & Infrastructure:** Identity & Access Management (IAM), Windows Security, Linux Administration, Networking (TCP/IP, DNS, HTTP/HTTPS)
-- **Security Principles:** CIA Triad, Defense in Depth, Principle of Least Privilege, Multi-Factor Authentication (MFA), Zero Trust
+- **Incident Investigation & Response (DFIR):** Phishing triage, unauthorized access investigation, timeline reconstruction, and containment workflows aligned with the **NIST Incident Response Lifecycle (PICERL)**
+- **Security Operations & Log Analysis:** Windows Event Logs, Linux artifacts, packet inspection (**Wireshark**), and SIEM fundamentals (**Splunk**)
+- **Threat Intelligence & Frameworks:** Identifying Indicators of Compromise (IoCs), **MITRE ATT&CK** threat mapping, and security advisory reporting
+- **Networking & System Fundamentals:** TCP/IP, DNS, HTTP/HTTPS, TLS, Windows & Linux administration, and layered defense principles (CIA Triad, Defense in Depth, MFA)
 
 ---
 
 ## 🚀 What I'm Currently Working On
 
 - Pursuing undergraduate studies in **Computer Forensics** at **UNIRAZAK** (Kuala Lumpur, Malaysia)
-- Conducting hands-on defensive security labs on **TryHackMe** (*Cyber Security 101*) and **Microsoft Learn** (*Azure & Cloud Security*)
-- Designing security architecture diagrams, network flow analyses, and structured technical documentation
-- Creating educational technology and cybersecurity content via **YouTube** and **The Siam Network**
+- Conducting hands-on defensive security and SOC labs on **TryHackMe** (*Cyber Security 101* & *SOC Level 1*)
+- Authoring executive-grade **Incident Investigation Reports** and defensive playbooks in my public GitHub portfolio
+- Leading **[The Siam Network](https://www.facebook.com/TheSiamNetwork)** (*Learn. Build. Research. Grow.*)—simplifying cybersecurity awareness, digital safety, and structured learning for global audiences
 
 ---
 
-## 📂 Featured Project
+## 📂 Featured Projects
 
-### 🌐 [Internet Security Flow Analysis](https://github.com/Siambabon/internet-security-analysis)
-A foundational defensive-security project tracing an end-to-end internet request workflow while examining network trust boundaries, common attack surfaces, and layered security controls.
+### 🛡️ [DFIR & Security Investigation Portfolio](https://github.com/Siambabon/DFIR-and-Security-Portfolio) *(Active Repository)*
+A structured collection of simulated enterprise incident investigation reports, phishing and log analysis case studies, and defensive security playbooks mapped to **MITRE ATT&CK** and **NIST PICERL**.
+
+### 🌐 [Internet Security Flow Analysis](https://github.com/Siambabon/internet-security-analysis) *(Foundational Research)*
+A defensive-security research project tracing an end-to-end internet request workflow while examining network trust boundaries, common attack surfaces, and layered security controls.
 - **Key Topics Covered:** DNS resolution, HTTP/HTTPS & TLS, DNS spoofing, Man-in-the-Middle (MitM) attacks, phishing, misconfigurations, injection attacks, firewalls, MFA, logging/monitoring, and the CIA Triad.
 
 ---
@@ -40,36 +42,37 @@ A foundational defensive-security project tracing an end-to-end internet request
 ## 🏆 Certifications & Honors
 
 ### 📜 Certifications
+- **Google IT Support Professional Certificate** — Google (Networking, OS Security & System Administration)
 - **Pre-Security Pathway** — TryHackMe
-- **Technical Support Fundamentals** — Google
 - **Exercising Leadership: Foundational Principles** — edX (HarvardX)
 
 ### 🏅 Selected Honors & Recognition
 - **Global Learner Spotlight** — Featured by Coursera (*"From Textbooks to Tech: Meet Siam"*)
-- **National Champion** — Bangladesh Astrobiology Olympiad
+- **National Champion (1st Place)** — Bangladesh Astrobiology Olympiad
 - **Global Winner (2nd Position)** — Notre Dame Green Olympiad
 - **International Semifinalist** — Climate Science Olympiad
 - **Top 9% Globally** — Immerse Education Essay Competition (UK)
 
 ---
 
-## 🛠️ Technologies & Concepts
+## 🛠️ Core Tools & Concepts
 
-`Microsoft Azure` • `Windows Security` • `Linux` • `IAM` • `TCP/IP` • `DNS` • `HTTP/HTTPS` • `TLS` • `Computer Forensics` • `Incident Response` • `SOC` • `Risk Analysis` • `Git` • `GitHub` • `Markdown`
+`Incident Response` • `Digital Forensics` • `SOC Operations` • `Log Analysis` • `Phishing Triage` • `Threat Intelligence` • `SIEM` • `Wireshark` • `Windows Event Logs` • `Linux` • `TCP/IP` • `DNS` • `HTTP/HTTPS` • `TLS` • `MITRE ATT&CK` • `NIST PICERL` • `Git` • `GitHub`
 
 ---
 
-## 🎯 Long-Term Goal
+## 🎯 Career Focus
 
-To grow into a **Cybersecurity Consultant** and **Security Architect** specializing in Cloud Security and Security Risk Management—helping organizations design resilient, secure environments while bridging technical execution with business objectives.
+To specialize as an **Incident Responder** and **Digital Forensics (DFIR) Analyst**—helping organizations detect threats early, investigate security incidents with precision, and strengthen their defensive posture through clear, actionable reporting.
 
 ---
 
 ## 🤝 Connect With Me
 
-- 📧 **Email:** [siambabon.it@gmail.com](mailto:siambabon.it@gmail.com)
+- 🛡️ **The Siam Network:** [facebook.com/TheSiamNetwork](https://www.facebook.com/TheSiamNetwork) *(Learn. Build. Research. Grow.)*
 - 💼 **LinkedIn:** [linkedin.com/in/siambabon](https://www.linkedin.com/in/siambabon)
 - 🌐 **Portfolio:** [about.me/mdsiambabon](https://about.me/mdsiambabon)
+- 📧 **Email:** [siambabon.it@gmail.com](mailto:siambabon.it@gmail.com)
 - 📍 **Location:** Kuala Lumpur, Malaysia
 
 ---
