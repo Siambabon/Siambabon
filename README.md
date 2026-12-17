@@ -42,7 +42,7 @@ A defensive-security research project tracing an end-to-end internet request wor
 ## 🏆 Certifications & Honors
 
 ### 📜 Certifications
-- **Google IT Support Professional Certificate** — Google (Networking, OS Security & System Administration)
+- **Technical Support Fundamentals - Google** — Google (Networking, OS Security & System Administration)
 - **Pre-Security Pathway** — TryHackMe
 - **Exercising Leadership: Foundational Principles** — edX (HarvardX)
 
